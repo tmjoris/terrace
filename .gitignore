@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+TestResults/
+
+# Web
+node_modules/
+dist/
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store

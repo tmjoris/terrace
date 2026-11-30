@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Terrace.Api.Tests/Terrace.Api.Tests.csproj" />
+  <Project Path="Terrace.Api/Terrace.Api.csproj" />
+</Solution>
